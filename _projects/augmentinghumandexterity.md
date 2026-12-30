@@ -2,7 +2,7 @@
 layout: project
 category: workshop
 date:  2026-11-02 00:00:00 +0000
-title: "Workshop on Augmenting Human Dexterity: From Multisensory Feedback and Motor Capabilities to Skill Acquisition"
+title: "Workshop on augmenting human dexterity: from multisensory feedback and motor capabilities to skill acquisition"
 author: "<b>Shan-Yuan Teng</b>, Tan Gemicioglu, Kyungyeon Lee, Dishita G Turakhia, Patricia Alves-Oliveira, Jennifer Jacobs, Hideki Koike, Pedro Lopes, Jun Nishida"
 publication:  "UIST 2026 Workshop"
 thumbnail: /projects/dexterityworkshop.jpg
