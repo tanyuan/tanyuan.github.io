@@ -2,19 +2,14 @@
 layout: bio
 ---
 
-Shan-Yuan Teng is an Assistant Professor and Yushan Young Fellow in the Department of Computer Science & Information Engineering (CSIE) at **National Taiwan University** (NTU) in Taipei, Taiwan, where he leads the [Dexterous Interaction Lab](https://lab.tengshanyuan.info).
+Shan-Yuan Teng is an **Assistant Professor** and Yushan Young Fellow in the **Department of Computer Science & Information Engineering** (CSIE) at **National Taiwan University** (NTU) in Taipei, Taiwan, where he leads the [Dexterous Interaction Lab](https://lab.tengshanyuan.info).
 
-Shan-Yuan's research advances a new generation of **multimodal user interfaces**, with a focus on **haptic devices** that create programmable sensations of touch and force. These devices aim to enhance users' dexterity across interaction paradigms such as virtual and augmented reality (VR/AR/XR), wearables, and assistive technologies. His work has been published at premier **Human-Computer Interaction (HCI)** venues, including **ACM CHI and UIST**, and demonstrated at SIGGRAPH and IEEE Haptics.
+Shan-Yuan's research advances **multimodal user interfaces**, with a focus on **haptic devices** that create programmable sensations of touch and force. These devices aim to enhance users' dexterity in virtual and augmented reality (VR/AR/XR), wearables, and assistive technologies. His work has been published at premier **Human-Computer Interaction (HCI)** venues, including **ACM CHI and UIST**, and demonstrated at SIGGRAPH and IEEE Haptics. He has served as an **Associate Chair** for CHI, UIST, DIS, and SIGGRAPH Asia Emerging Technologies.
 
-Shan-Yuan received his PhD in Computer Science from the University of Chicago, advised by [Prof. Pedro Lopes](http://plopes.org/). Shan-Yuan also holds an M.S. in Computer Science and a B.S. in Electrical Engineering from National Taiwan University.
+Shan-Yuan received his PhD in Computer Science from the **University of Chicago**, advised by [Prof. Pedro Lopes](http://plopes.org/). Shan-Yuan also holds an M.S. in Computer Science and a B.S. in Electrical Engineering from National Taiwan University.
 
 [&nbsp;tengshanyuan@csie.ntu.edu.tw&nbsp;] [&nbsp;[CV](/ShanYuanTeng_CV.pdf)&nbsp;] [&nbsp;[Google&nbsp;Scholar](https://scholar.google.com/citations?user=FOngQGAAAAAJ)&nbsp;] [&nbsp;[ORCID](https://orcid.org/0000-0002-1079-097X)&nbsp;]  [&nbsp;[dblp](https://dblp.org/pid/198/1884.html)&nbsp;]\\
 <small>* Shan-Yuan is my first name</small>
-
-## Academic service
-
-- I serve as an **Associate Chair** for **ACM CHI 2027**, **DIS 2026**, **UIST 2024**, **SIGGRAPH Asia 2025 & 2026 Emerging Technologies**, and Augmented Humans 2024 & 2026.
-- I regularly review papers for ACM CHI, UIST, DIS, SIGGRAPH (Technical Paper), IEEE ISMAR, IEEE VR, IEEE Haptics, IEEE Robotics and Automation Letters, and International Journal of Human-Computer Studies.
 
 ## Publications
 
@@ -56,6 +51,9 @@ Shan-Yuan received his PhD in Computer Science from the University of Chicago, a
                   
                   {% if project.award %}
                   <div class="project-award"><b>{{ project.award }}</b></div>
+                  {% endif %}
+                  {% if project.funding %}
+                  <div class="project-funding"><b>🌱 Funding: {{ project.funding }}</b></div>
                   {% endif %}
                   
                   <div class="project-link">
@@ -196,7 +194,7 @@ Shan-Yuan received his PhD in Computer Science from the University of Chicago, a
   </ul>
 </div>
 
-<h2>Workshop</h2>
+<h2 id="workshop">Workshop</h2>
 
 <div class="project-list">
   <ul>
@@ -279,7 +277,7 @@ Shan-Yuan received his PhD in Computer Science from the University of Chicago, a
   </ul>
 </div>
 
-<h2>PhD thesis</h2>
+<h2 id="thesis">PhD thesis</h2>
 
 <div class="project-list">
   <ul>
@@ -360,7 +358,37 @@ Shan-Yuan received his PhD in Computer Science from the University of Chicago, a
 
 ## Teaching
 
-- Spring 2026 **[CSIE7641: Multimodal Human-Computer Interaction](https://lab.tengshanyuan.info/class/multimodal-HCI)** (graduate)
-- Fall 2025 **[CSIE5647: Making and Inventing Interactive Devices](https://lab.tengshanyuan.info/class/making-devices)** (undergrad)
+<div class="project-list">
+  <ul>
+    <li>
+      <div class="project-col-wrapper">
+        <div class="project-col project-col-1">
+          <a href="https://lab.tengshanyuan.info/class/making-devices"><img src="/assets/teaching/making-devices.jpg" alt="A student's copper-taped robot from the final project"/></a>
+        </div>
+        <div class="project-col project-col-2">
+          <span class="project-title">CSIE5647: Making and Inventing Interactive Devices</span>
+          <div class="project-publication">Fall semester (undergrad elective, English), National Taiwan University</div>
+          <div class="project-link">
+            [ <a href="https://lab.tengshanyuan.info/class/making-devices">Class page</a> ]
+          </div>
+        </div>
+      </div>
+    </li>
+    <li>
+      <div class="project-col-wrapper">
+        <div class="project-col project-col-1">
+          <a href="https://lab.tengshanyuan.info/class/multimodal-HCI"><img src="/assets/teaching/multimodal-HCI.jpg" alt="A clear acrylic robotic arm demo at the class mini expo"/></a>
+        </div>
+        <div class="project-col project-col-2">
+          <span class="project-title">CSIE7641: Multimodal Human-Computer Interaction</span>
+          <div class="project-publication">Spring semester (graduate elective, English), National Taiwan University</div>
+          <div class="project-link">
+            [ <a href="https://lab.tengshanyuan.info/class/multimodal-HCI">Class page</a> ]
+          </div>
+        </div>
+      </div>
+    </li>
+  </ul>
+</div>
 
 {% include footer.html %}

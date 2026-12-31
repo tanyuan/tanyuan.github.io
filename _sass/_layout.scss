@@ -40,9 +40,20 @@
 
 .site-nav {
     margin-top: $spacing-unit/4;
+    margin-bottom: $spacing-unit;
     font-size: 1.2em;
     line-height: 2em;
     font-family: $title-font-family;
+    display: flex;
+    flex-wrap: wrap;
+    justify-content: space-between;
+    column-gap: 20px;
+
+    // Small enough to keep all links on one row on phones
+    @include media-query($on-palm) {
+        font-size: .95em;
+        column-gap: 8px;
+    }
 
     .menu-icon {
         display: none;
@@ -51,12 +62,6 @@
     .page-link {
         color: $text-color;
         line-height: $base-line-height;
-        display: inline-block;
-
-        // Gaps between nav items, but not on the last one
-        &:not(:last-child) {
-            margin-right: 20px;
-        }
     }
 }
 
@@ -413,6 +418,13 @@ h2.post-title {
     font-weight: 700;
     font-size: .8em;
     color: $alt-color;
+}
+
+.project-funding {
+    font-family: $title-font-family;
+    font-weight: 700;
+    font-size: .8em;
+    color: $grey-color;
 }
 
 

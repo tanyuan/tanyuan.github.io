@@ -9,6 +9,16 @@ layout: home
 
   <br>
   <div class="post-content">
+      {% if page.url == "/" %}
+      <nav class="site-nav" aria-label="Page sections">
+        <a class="page-link" href="https://lab.tengshanyuan.info/">Lab</a>
+        <a class="page-link" href="#publications">Publications</a>
+        <a class="page-link" href="#demos">Demos</a>
+        <a class="page-link" href="#workshop">Workshop</a>
+        <a class="page-link" href="#thesis">Thesis</a>
+        <a class="page-link" href="#teaching">Teaching</a>
+      </nav>
+      {% endif %}
       <div class="bio-col-wrapper">
         <div class="bio-col bio-col-1">
             <img src="/assets/ShanYuanTeng_photo.jpg">
